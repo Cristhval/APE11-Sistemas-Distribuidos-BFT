@@ -8,6 +8,7 @@ import Reservas from './components/Reservas';
 import Notificaciones from './components/Notificaciones';
 import AdminPanel from './components/AdminPanel';
 import RequireRole from './components/RequireRole';
+import ConsensoBFT from './components/ConsensoBFT';
 import { authService } from './services/api';
 
 /**
@@ -38,6 +39,7 @@ export default function App() {
       <main className="content">
         <Routes>
           <Route path="/" element={<Vuelos />} />
+          <Route path="/consenso-bft" element={<ConsensoBFT />} />
           <Route path="/login" element={<Login />} />
           <Route path="/registro" element={<Registro />} />
           <Route

@@ -45,6 +45,7 @@ function Navbar() {
       </Link>
 
       <div className="navbar-actions">
+        <Link to="/consenso-bft">Consenso BFT</Link>
         {usuario ? (
           <>
             <Link to="/reservas">Mis reservas</Link>

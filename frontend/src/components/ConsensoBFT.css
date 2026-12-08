@@ -1,0 +1,262 @@
+.bft-container {
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 20px;
+    color: #1e293b;
+}
+
+.bft-header {
+    margin-bottom: 25px;
+}
+
+.bft-header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.bft-header p {
+    color: #64748b;
+    margin: 5px 0;
+}
+
+.bft-metricas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.bft-metrica {
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.bft-metrica span {
+    display: block;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.bft-metrica strong {
+    display: block;
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.bft-seccion {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.bft-seccion h2 {
+    margin-bottom: 20px;
+}
+
+.bft-nodos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 15px;
+}
+
+.bft-nodo {
+    border: 1px solid #cbd5e1;
+    border-left: 5px solid #16a34a;
+    border-radius: 8px;
+    padding: 15px;
+    background: #f8fafc;
+}
+
+.bft-nodo h3 {
+    font-size: 16px;
+    margin: 0 0 10px;
+}
+
+.bft-nodo p {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.bft-nodo.honesto {
+    border-left-color: #16a34a;
+}
+
+.bft-nodo.bizantino {
+    border-left-color: #dc2626;
+    background: #fef2f2;
+}
+
+.bft-nodo.caido {
+    border-left-color: #64748b;
+    background: #e2e8f0;
+}
+
+.bft-coordinador {
+    color: #2563eb;
+}
+
+.bft-botones {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.bft-container button {
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: white;
+    color: #1e293b;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.bft-container button:hover {
+    background: #e2e8f0;
+}
+
+.bft-container button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.bft-container button.bft-primario {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.bft-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.bft-exito,
+.bft-error {
+    padding: 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.bft-exito {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.bft-error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.bft-detalles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.bft-fila-grafico {
+    display: grid;
+    grid-template-columns: 200px 1fr 190px;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0;
+    font-size: 13px;
+}
+
+.bft-barra {
+    display: flex;
+    height: 26px;
+    overflow: hidden;
+    background: #e2e8f0;
+    border-radius: 5px;
+}
+
+.bft-si,
+.bft-no {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.bft-si {
+    background: #16a34a;
+}
+
+.bft-no {
+    background: #dc2626;
+}
+
+.bft-leyenda-si {
+    color: #16a34a;
+}
+
+.bft-leyenda-no {
+    color: #dc2626;
+}
+
+.bft-registro {
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 15px;
+    border-radius: 6px;
+    max-height: 280px;
+    overflow-y: auto;
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+.bft-tabla-contenedor {
+    overflow-x: auto;
+}
+
+.bft-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.bft-tabla th,
+.bft-tabla td {
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+.bft-tabla th {
+    background: #1e293b;
+    color: white;
+}
+
+.bft-tabla tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.bft-container summary {
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+
+    .bft-fila-grafico {
+        grid-template-columns: 1fr;
+    }
+
+    .bft-container {
+        padding: 10px;
+    }
+}
