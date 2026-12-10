@@ -1,0 +1,5 @@
+bizantinos,honestos,rondas,consenso,sin_consenso,aprobadas,rondas_inconsistentes,porcentaje_consenso,cumple_bft
+0,7,20,20,0,20,0,100.0,True
+1,6,20,20,0,20,20,100.0,True
+2,5,20,20,0,20,20,100.0,True
+3,4,20,0,20,0,20,0.0,False
